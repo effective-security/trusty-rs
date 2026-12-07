@@ -23,7 +23,7 @@ jobs:
     steps:
       - name: Detect duplicate or documentation-only changes
         id: noop
-        uses: fkirc/skip-duplicate-actions@v5.3.2
+        uses: fkirc/skip-duplicate-actions@v5.3.3
         with:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           paths_ignore: >-
